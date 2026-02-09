@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 in# Automated ML Pipeline for Customer Purchase Prediction
 
 This project implements an end-to-end automated machine learning pipeline for predicting customer purchase behavior. It uses **DVC** for pipeline orchestration and **MLflow** for experiment tracking.
@@ -78,3 +79,7 @@ model:
 - **MLflow**: Model lifecycle management.
 - **Scikit-learn**: Machine Learning library.
 - **Pandas**: Data manipulation.
+=======
+# Retail_Analytics
+RETAIL FUTURE PREDICTION OF FUTURE USING ML AND MLOPS
+>>>>>>> e187c76abf42bd068203c73444d0d5d1d01b5ee9
